@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<robot name="ur5">
+
+  <!-- Base -->
+  <link name="base_link"/>
+
+  <!-- Shoulder -->
+  <joint name="shoulder_pan_joint" type="revolute">
+    <parent link="base_link"/>
+    <child link="shoulder_link"/>
+    <origin xyz="0 0 0.089159" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-6.283" upper="6.283" effort="150" velocity="3.15"/>
+  </joint>
+  <link name="shoulder_link"/>
+
+  <!-- Upper arm -->
+  <joint name="shoulder_lift_joint" type="revolute">
+    <parent link="shoulder_link"/>
+    <child link="upper_arm_link"/>
+    <origin xyz="0 0 0" rpy="0 1.5707 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-6.283" upper="6.283" effort="150" velocity="3.15"/>
+  </joint>
+  <link name="upper_arm_link"/>
+
+  <!-- Forearm -->
+  <joint name="elbow_joint" type="revolute">
+    <parent link="upper_arm_link"/>
+    <child link="forearm_link"/>
+    <origin xyz="-0.425 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-6.283" upper="6.283" effort="150" velocity="3.15"/>
+  </joint>
+  <link name="forearm_link"/>
+
+  <!-- Wrist 1 -->
+  <joint name="wrist_1_joint" type="revolute">
+    <parent link="forearm_link"/>
+    <child link="wrist_1_link"/>
+    <origin xyz="-0.39225 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-6.283" upper="6.283" effort="28" velocity="3.2"/>
+  </joint>
+  <link name="wrist_1_link"/>
+
+  <!-- Wrist 2 -->
+  <joint name="wrist_2_joint" type="revolute">
+    <parent link="wrist_1_link"/>
+    <child link="wrist_2_link"/>
+    <origin xyz="0 0 0.10915" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-6.283" upper="6.283" effort="28" velocity="3.2"/>
+  </joint>
+  <link name="wrist_2_link"/>
+
+  <!-- Wrist 3 -->
+  <joint name="wrist_3_joint" type="revolute">
+    <parent link="wrist_2_link"/>
+    <child link="tool0"/>
+    <origin xyz="0 0 0.09465" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-6.283" upper="6.283" effort="28" velocity="3.2"/>
+  </joint>
+
+  <!-- Tool -->
+  <link name="tool0"/>
+
+</robot>

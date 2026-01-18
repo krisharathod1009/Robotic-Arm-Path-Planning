@@ -1,0 +1,12 @@
+{
+  "part_id": "bolt_m4",
+  "name": "M4 Hex Bolt",
+  "cad_file": "cad_models/m4_hex_bolt.step",
+  "bounding_box_mm": { "x": 20, "y": 7, "z": 7 },
+  "mass_kg": 0.005,
+  "material": "Steel",
+  "approach_vectors": [
+    { "x": 0, "y": 0, "z": 1 }
+  ],
+  "description": "Standard ISO M4 hex bolt used for fastening operations."
+}

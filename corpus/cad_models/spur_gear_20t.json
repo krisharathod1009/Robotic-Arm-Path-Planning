@@ -1,0 +1,12 @@
+{
+  "part_id": "gear_20t",
+  "name": "20-Tooth Spur Gear",
+  "cad_file": "cad_models/spur_gear_20t.step",
+  "bounding_box_mm": { "x": 30, "y": 30, "z": 10 },
+  "mass_kg": 0.05,
+  "material": "Steel",
+  "approach_vectors": [
+    { "x": 0, "y": 0, "z": 1 }
+  ],
+  "description": "20-tooth spur gear used in simple mechanical transmission assemblies."
+}

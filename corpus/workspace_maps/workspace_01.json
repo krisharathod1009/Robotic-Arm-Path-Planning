@@ -1,0 +1,48 @@
+{
+  "workspace_id": "ws01",
+  "description": "UR5 lab workspace with table, part bin, and static obstacle.",
+
+  "robot_base_pose": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+
+  "objects": [
+    {
+      "id": "work_table",
+      "type": "static",
+      "shape": "box",
+      "pose": { "x": 0.6, "y": 0.0, "z": -0.35 },
+      "dimensions": { "x": 1.2, "y": 0.8, "z": 0.7 }
+    },
+    {
+      "id": "part_bin",
+      "type": "static",
+      "shape": "box",
+      "pose": { "x": 0.3, "y": 0.4, "z": 0.05 },
+      "dimensions": { "x": 0.3, "y": 0.3, "z": 0.1 }
+    },
+    {
+      "id": "static_obstacle",
+      "type": "static",
+      "shape": "cylinder",
+      "pose": { "x": 0.5, "y": -0.3, "z": 0.25 },
+      "dimensions": { "radius": 0.05, "height": 0.5 }
+    }
+  ],
+
+  "allowed_zones": [
+    {
+      "name": "assembly_zone",
+      "bounds": {
+        "x_min": 0.2,
+        "x_max": 0.8,
+        "y_min": -0.5,
+        "y_max": 0.5,
+        "z_min": 0.0,
+        "z_max": 0.8
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "project_name": "UR5_Robotic_Assembly_Path_Planning",
+  "description": "Corpus index containing CAD models, metadata, robot description, workspace maps, joint limits, and constraints for retrieval-augmented motion planning.",
+  
+  "parts": [
+    {
+      "part_id": "bolt_m4",
+      "name": "M4 Hex Bolt",
+      "metadata_file": "cad_models/m4_hex_bolt.json",
+      "cad_file": "cad_models/m4_hex_bolt.step",
+      "category": "fastener"
+    },
+    {
+      "part_id": "nema17",
+      "name": "NEMA 17 Stepper Motor",
+      "metadata_file": "cad_models/nema17_stepper_motor.json",
+      "cad_file": "cad_models/nema17_stepper_motor.step",
+      "category": "motor"
+    },
+    {
+      "part_id": "bearing_608",
+      "name": "608 Ball Bearing",
+      "metadata_file": "cad_models/608_ball_bearing.json",
+      "cad_file": "cad_models/608_ball_bearing.step",
+      "category": "bearing"
+    },
+    {
+      "part_id": "l_bracket",
+      "name": "Aluminum L Bracket",
+      "metadata_file": "cad_models/aluminum_l_bracket.json",
+      "cad_file": "cad_models/aluminum_l_bracket.step",
+      "category": "structural"
+    }
+  ],
+
+  "robot_description": {
+    "robot_name": "UR5",
+    "urdf_file": "robot_description/ur5.urdf",
+    "srdf_file": "robot_description/ur5.srdf",
+    "collision_mesh_path": "robot_description/meshes/",
+    "metadata_file": "robot_description/ur5_metadata.json"
+  },
+
+  "workspace_maps": [
+    {
+      "workspace_id": "ws01",
+      "description": "Simple lab workspace with one static obstacle and a table.",
+      "workspace_file": "workspace_maps/workspace_01.json"
+    }
+  ],
+
+  "joint_limits": {
+    "file": "joint_limits/ur5_joint_limits.yaml"
+  },
+
+  "control_constraints": {
+    "file": "control_constraints/ur5_control.yaml"
+  },
+
+  "sensor_data_sources": [
+    {
+      "type": "camera",
+      "folder": "sensor_data/camera/",
+      "notes": "Object detection, pose estimation"
+    },
+    {
+      "type": "force_torque",
+      "folder": "sensor_data/ft_sensor/",
+      "notes": "Insertion force monitoring"
+    }
+  ]
+}

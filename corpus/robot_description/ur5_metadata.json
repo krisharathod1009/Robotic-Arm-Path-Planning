@@ -1,0 +1,31 @@
+{
+  "robot_name": "UR5",
+  "manufacturer": "Universal Robots",
+  "degrees_of_freedom": 6,
+  "robot_type": "articulated",
+  "urdf_file": "robot_description/ur5.urdf",
+  "srdf_file": "robot_description/ur5.srdf",
+  "base_frame": "base_link",
+  "tool_frame": "tool0",
+
+  "reach_mm": 850,
+  "payload_kg": 5,
+
+  "joint_names": [
+    "shoulder_pan_joint",
+    "shoulder_lift_joint",
+    "elbow_joint",
+    "wrist_1_joint",
+    "wrist_2_joint",
+    "wrist_3_joint"
+  ],
+
+  "common_tasks": [
+    "pick_and_place",
+    "bearing_insertion",
+    "screw_fastening",
+    "object_transport"
+  ],
+
+  "notes": "Standard UR5 robot used for research and industrial automation."
+}

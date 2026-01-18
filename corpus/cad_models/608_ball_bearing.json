@@ -1,0 +1,12 @@
+{
+  "part_id": "bearing_608",
+  "name": "608 Ball Bearing",
+  "cad_file": "cad_models/608_ball_bearing.step",
+  "bounding_box_mm": { "x": 22, "y": 22, "z": 7 },
+  "mass_kg": 0.012,
+  "material": "Chrome Steel",
+  "approach_vectors": [
+    { "x": 0, "y": 1, "z": 0 }
+  ],
+  "description": "608 deep groove ball bearing used for rotational assemblies."
+}

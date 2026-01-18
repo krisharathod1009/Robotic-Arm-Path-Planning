@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<robot name="ur5">
+
+  <group name="manipulator">
+    <chain base_link="base_link" tip_link="tool0"/>
+  </group>
+
+  <end_effector name="tool0" parent_link="tool0" group="manipulator"/>
+
+</robot>

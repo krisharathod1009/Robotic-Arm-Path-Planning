@@ -1,0 +1,12 @@
+{
+  "part_id": "nema17",
+  "name": "NEMA 17 Stepper Motor",
+  "cad_file": "cad_models/nema17_stepper_motor.step",
+  "bounding_box_mm": { "x": 42, "y": 42, "z": 48 },
+  "mass_kg": 0.35,
+  "material": "Aluminum + Steel",
+  "approach_vectors": [
+    { "x": -1, "y": 0, "z": 0 }
+  ],
+  "description": "Standard NEMA 17 stepper motor commonly used in robotic assemblies."
+}

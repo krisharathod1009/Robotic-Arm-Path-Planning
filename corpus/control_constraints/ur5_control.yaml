@@ -1,0 +1,19 @@
+control_constraints:
+  max_linear_speed_m_s: 1.0
+  max_angular_speed_rad_s: 2.0
+
+  max_joint_jerk_rad_s3: 50
+  trajectory_profile: "min_jerk"
+
+  force_control:
+    enabled: true
+    max_end_effector_force_n: 40
+    insertion_force_n: 15
+
+  safety:
+    emergency_stop_conditions:
+      - "collision_detected"
+      - "force_exceeds_limit"
+      - "joint_limit_violation"
+
+  controller_type: "position_velocity"
